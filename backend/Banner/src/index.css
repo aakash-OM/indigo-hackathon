@@ -1,0 +1,77 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #070D1A;
+  color: #fff;
+  font-family: 'Inter', system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #0D1929;
+}
+::-webkit-scrollbar-thumb {
+  background: #1B4FA8;
+  border-radius: 3px;
+}
+
+.glass {
+  background: rgba(13, 25, 41, 0.8);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(27, 79, 168, 0.2);
+}
+
+.glow-blue {
+  box-shadow: 0 0 30px rgba(27, 79, 168, 0.4);
+}
+
+.glow-cyan {
+  box-shadow: 0 0 30px rgba(0, 180, 216, 0.4);
+}
+
+.shimmer-bg {
+  background: linear-gradient(
+    90deg,
+    rgba(13, 25, 41, 0.5) 25%,
+    rgba(27, 79, 168, 0.15) 50%,
+    rgba(13, 25, 41, 0.5) 75%
+  );
+  background-size: 1000px 100%;
+  animation: shimmer 2s infinite;
+}
+
+[contenteditable]:focus {
+  outline: 2px solid rgba(0, 180, 216, 0.6);
+  outline-offset: 4px;
+  border-radius: 4px;
+}
+
+.banner-text-editable {
+  cursor: text;
+  border-radius: 4px;
+  transition: outline 0.2s;
+}
+
+.banner-text-editable:hover {
+  outline: 1px dashed rgba(255, 255, 255, 0.4);
+  outline-offset: 4px;
+}
